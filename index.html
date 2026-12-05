@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#3f4a2b" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111410" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Overwatch Fitness Force Element program on a 2-2-2-4 roster: day sheets, tap-to-log sets, tests and progress. Your log stays on your device.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Overwatch">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<title>Overwatch Program</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=JSON.parse(localStorage.getItem("overwatch-v1")||"null");t=t&&t.S&&t.S.theme;if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header class="top"><div class="in"><div class="brand">Overwatch<small>2-2-2-4</small></div><div class="hstat" id="hstat"></div></div><nav class="strip hidden" id="strip" aria-label="This roster cycle"></nav></header>
+<main class="wrap" id="view"></main>
+<nav class="tabs" aria-label="Sections"><div class="in">
+  <button data-tab="day" aria-current="page"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M8 14h3"/></svg>Day</button>
+  <button data-tab="plan"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h1M4 12h1M4 18h1"/></svg>Plan</button>
+  <button data-tab="progress"><svg viewBox="0 0 24 24"><path d="M4 19h16"/><path d="M5 15l4-5 4 3 6-7"/></svg>Progress</button>
+  <button data-tab="setup"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>Setup</button>
+</div></nav>
+<div id="timer" class="timer hidden" role="timer" aria-live="polite"><div class="tbar"><i></i></div><div class="tl"><span class="tt"></span><span class="tw2"></span></div><button type="button" data-t="-15" aria-label="Take 15 seconds off">−15</button><button type="button" data-t="15" aria-label="Add 15 seconds">+15</button><button type="button" data-t="x">Stop</button></div>
+<input type="file" id="importFile" accept="application/json,.json" class="hidden">
+<script src="program.js"></script>
+<script src="app.js"></script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(function(){});}</script>
+</body>
+</html>

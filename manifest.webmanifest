@@ -1,0 +1,17 @@
+{
+  "name": "Overwatch Program (2-2-2-4)",
+  "short_name": "Overwatch",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eceee6",
+  "theme_color": "#3f4a2b",
+  "description": "Overwatch Fitness Force Element program on a 2-2-2-4 roster: day sheets, tap-to-log sets, tests and progress.",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
